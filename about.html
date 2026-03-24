@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>องค์การบริหารส่วนตำบลเขาย้อย</title>
+  <meta name="description" content="เว็บไซต์อย่างเป็นทางการ อบต.เขาย้อย" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body { font-family: 'Sarabun', sans-serif; }
+    .glass { backdrop-filter: blur(14px); background: rgba(255,255,255,0.92); }
+  </style>
+</head>
+
+<body class="bg-gradient-to-r from-emerald-100 via-emerald-50 to-white text-gray-800">
+
+  <!-- TOP BAR -->
+  <div class="bg-emerald-800 text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="building-2" class="w-4 h-4"></i>
+        <span>องค์การบริหารส่วนตำบลเขาย้อย</span>
+      </div>
+      <div class="hidden md:block">โทร: 032-5620612</div>
+    </div>
+  </div>
+
+  <!-- NAVBAR (✅ ให้เหมือนหน้าแรกเป๊ะ) -->
+  <header class="sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 mt-3">
+      <div class="glass rounded-2xl shadow-lg px-6 py-4 flex items-center justify-between">
+
+        <div class="flex items-center gap-3">
+<img src="logo.png" class="w-12 h-12 object-contain">
+          <div>
+            <div class="font-extrabold">อบต.เขาย้อย</div>
+            <div class="text-xs text-gray-500">Khao Yoi Subdistrict</div>
+          </div>
+        </div>
+
+        <!-- ⭐ เมนูตรงตามภาพที่ผู้ใช้ส่ง -->
+        <nav class="hidden lg:flex gap-6 font-semibold text-sm">
+          <a href="index.html" class="hover:text-emerald-700">หน้าแรก</a>
+          <a href="about.html" class="text-emerald-700 font-bold">เกี่ยวกับ</a>
+          <a href="news.html" class="hover:text-emerald-700">ข่าว</a>
+          <a href="services.html" class="hover:text-emerald-700">บริการ</a>
+          <a href="budget.html" class="hover:text-emerald-700">งบประมาณ</a>
+          <a href="contact.html" class="hover:text-emerald-700">ติดต่อ</a>
+        </nav>
+
+        <button id="menuBtn" class="lg:hidden text-emerald-900">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu (ให้ตรงกันด้วย) -->
+    <div id="mobileMenu" class="hidden lg:hidden max-w-7xl mx-auto px-4 mt-2">
+      <div class="bg-gradient-to-r rounded-2xl shadow p-4 space-y-2 text-sm">
+        <div>หน้าแรก</div>
+        <div>เกี่ยวกับ</div>
+        <div>ข่าว</div>
+        <div>บริการ</div>
+        <div>งบประมาณ</div>
+        <div>ติดต่อ</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="max-w-7xl mx-auto px-4 mt-6">
+    <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+      <img src="https://www.khaoyoicity.go.th/main/data1/images/1.jpg" class="w-full h-[260px] sm:h-[360px] lg:h-[420px] object-cover" />
+      <div class="absolute inset-0 bg-gradient-to-r from-emerald-900/80 to-transparent"></div>
+      <div class="absolute left-6 sm:left-10 top-1/2 -translate-y-1/2 text-white max-w-lg">
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold mb-3">องค์การบริหารส่วนตำบลเขาย้อย</h1>
+        <p class="text-sm sm:text-base opacity-90">คุณภาพชีวิตดี สาธารณูปโภคทั่วถึง บริการโปร่งใส ใส่ใจประชาชน</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-7xl mx-auto px-4 py-16">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-extrabold mb-3">เกี่ยวกับองค์การบริหารส่วนตำบล</h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        องค์การบริหารส่วนตำบลเขาย้อย เป็นหน่วยงานปกครองส่วนท้องถิ่นที่มุ่งพัฒนาคุณภาพชีวิตของประชาชน
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <img src="https://img.wongnai.com/p/1920x0/2022/04/09/81b97e72fa994938b691a1be355559dd.jpg" class="rounded-3xl shadow-xl w-full h-[320px] object-cover" />
+
+      <div class="space-y-6">
+        <div class="bg-gradient-to-b rounded-2xl shadow p-4 space-y-2 text-sm">
+          <h3 class="font-bold text-lg mb-2 text-emerald-700">วิสัยทัศน์</h3>
+          <p class="text-sm text-gray-600">พัฒนาโครงสร้างพื้นฐานให้ทั่วถึง บริหารงานโปร่งใส</p>
+        </div>
+
+        <div class="bg-gradient-to-b rounded-2xl shadow p-4 space-y-2 text-sm">
+          <h3 class="font-bold text-lg mb-2 text-emerald-700">พันธกิจ</h3>
+          <ul class="text-sm text-gray-600 list-disc pl-5 space-y-1">
+            <li>พัฒนาสาธารณูปโภค</li>
+            <li>ส่งเสริมเศรษฐกิจชุมชน</li>
+            <li>ยกระดับคุณภาพชีวิต</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="max-w-7xl mx-auto px-4 pb-16">
+    <h2 class="text-2xl font-extrabold mb-6">ข่าวประชาสัมพันธ์</h2>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-gradient-to-b rounded-2xl shadow p-4">ประกาศประชาสัมพันธ์</div>
+      <div class="bg-gradient-to-b rounded-2xl shadow p-4">กิจกรรมชุมชน</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-emerald-900 text-white mt-20">
+    <div class="max-w-7xl mx-auto px-4 py-10 text-center text-sm opacity-90">
+      © 2026 องค์การบริหารส่วนตำบลเขาย้อย
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>

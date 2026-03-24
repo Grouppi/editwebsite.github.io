@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บริการประชาชน - องค์การบริหารส่วนตำบลเขาย้อย</title>
+  <meta name="description" content="บริการประชาชน อบต.เขาย้อย" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body { font-family: 'Sarabun', sans-serif; }
+    .glass { backdrop-filter: blur(14px); background: rgba(255,255,255,0.92); }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-emerald-100 via-emerald-50 to-white text-gray-800">
+
+  <!-- TOP BAR -->
+  <div class="bg-emerald-800 text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex justify-between">
+      <div class="flex items-center gap-2">
+        <i data-lucide="building-2" class="w-4 h-4"></i>
+        <span>องค์การบริหารส่วนตำบลเขาย้อย</span>
+      </div>
+      <div class="hidden md:block">โทร: 032-5620612</div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 mt-3">
+      <div class="glass rounded-2xl shadow-lg px-6 py-4 flex items-center justify-between">
+
+        <div class="flex items-center gap-3">
+          <img src="logo.png" class="w-12 h-12 object-contain">
+          <div>
+            <div class="font-extrabold">อบต.เขาย้อย</div>
+            <div class="text-xs text-gray-500">Khao Yoi Subdistrict</div>
+          </div>
+        </div>
+
+        <nav class="hidden lg:flex gap-6 font-semibold text-sm">
+          <a href="index.html" class="hover:text-emerald-700">หน้าแรก</a>
+          <a href="about.html" class="hover:text-emerald-700">เกี่ยวกับ</a>
+          <a href="news.html" class="hover:text-emerald-700">ข่าว</a>
+          <a href="services.html" class="text-emerald-700 font-bold">บริการ</a>
+          <a href="budget.html" class="hover:text-emerald-700">งบประมาณ</a>
+          <a href="contact.html" class="hover:text-emerald-700">ติดต่อ</a>
+        </nav>
+
+        <button id="menuBtn" class="lg:hidden text-emerald-900">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden max-w-7xl mx-auto px-4 mt-2">
+      <div class="bg-white rounded-2xl shadow p-4 space-y-2 text-sm">
+        <div>หน้าแรก</div>
+        <div>เกี่ยวกับ</div>
+        <div>ข่าว</div>
+        <div class="font-bold text-emerald-700">บริการ</div>
+        <div>งบประมาณ</div>
+        <div>ติดต่อ</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="max-w-7xl mx-auto px-4 mt-8">
+    <div class="bg-gradient-to-r from-emerald-800 to-emerald-600 text-white rounded-3xl p-8 shadow-xl">
+      <h1 class="text-3xl font-extrabold mb-2">บริการประชาชน</h1>
+      <p class="opacity-90">ระบบบริการออนไลน์เพื่ออำนวยความสะดวกแก่ประชาชน</p>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section id="services" class="max-w-7xl mx-auto px-4 py-12">
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📢</div>
+        <h3 class="font-bold mb-2">แจ้งเรื่องร้องเรียน</h3>
+        <p class="text-sm text-gray-500 mb-4">แจ้งปัญหาความเดือดร้อนออนไลน์</p>
+        <button class="text-emerald-700 font-semibold text-sm">ใช้งาน →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📄</div>
+        <h3 class="font-bold mb-2">ดาวน์โหลดแบบฟอร์ม</h3>
+        <p class="text-sm text-gray-500 mb-4">เอกสารราชการที่จำเป็น</p>
+        <button class="text-emerald-700 font-semibold text-sm">ดูเอกสาร →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">💰</div>
+        <h3 class="font-bold mb-2">ชำระภาษีออนไลน์</h3>
+        <p class="text-sm text-gray-500 mb-4">ภาษีที่ดินและสิ่งปลูกสร้าง</p>
+        <button class="text-emerald-700 font-semibold text-sm">ชำระเงิน →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📊</div>
+        <h3 class="font-bold mb-2">ข้อมูลเปิด (ITA)</h3>
+        <p class="text-sm text-gray-500 mb-4">การเปิดเผยข้อมูลภาครัฐ</p>
+        <button class="text-emerald-700 font-semibold text-sm">เข้าชม →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">🏗️</div>
+        <h3 class="font-bold mb-2">ขออนุญาตก่อสร้าง</h3>
+        <p class="text-sm text-gray-500 mb-4">ยื่นคำขออนุญาตออนไลน์</p>
+        <button class="text-emerald-700 font-semibold text-sm">ยื่นคำขอ →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📅</div>
+        <h3 class="font-bold mb-2">จองคิวรับบริการ</h3>
+        <p class="text-sm text-gray-500 mb-4">จองคิวล่วงหน้าออนไลน์</p>
+        <button class="text-emerald-700 font-semibold text-sm">จองคิว →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📨</div>
+        <h3 class="font-bold mb-2">ติดต่อสอบถาม</h3>
+        <p class="text-sm text-gray-500 mb-4">ส่งคำถามถึงเจ้าหน้าที่</p>
+        <button class="text-emerald-700 font-semibold text-sm">ติดต่อ →</button>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow hover:shadow-xl transition p-6 text-center">
+        <div class="text-4xl mb-3">📰</div>
+        <h3 class="font-bold mb-2">สมัครรับข่าวสาร</h3>
+        <p class="text-sm text-gray-500 mb-4">รับข่าวผ่านอีเมล</p>
+        <button class="text-emerald-700 font-semibold text-sm">สมัคร →</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-emerald-900 text-white mt-20">
+    <div class="max-w-7xl mx-auto px-4 py-10 text-center text-sm opacity-90">
+      © 2026 องค์การบริหารส่วนตำบลเขาย้อย
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
